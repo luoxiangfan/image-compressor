@@ -49,10 +49,10 @@
     "release": "unbuild && npm publish"
   },
   "devDependencies": {
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "jiti": "^2.7.0",
     "prettier": "^3.10.3",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "unbuild": "^3.6.1"
   }
 }
